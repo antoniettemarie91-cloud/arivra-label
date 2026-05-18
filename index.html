@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arivra Label | Luxury Fashion Store</title>
+ <link rel="icon"type="image/png"href="file_00000000ad10722fbe1c5627b7a8fef7.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--gold:#d4af6d;
+--dark:#070707;
+--wine:#4b1020;
+--light:#fff8f7;
+--white:#ffffff;
+--gray:#777;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--light);
+color:#0a0a0a;
+overflow-x:hidden;
+}
+
+/* TOP BAR */
+
+.topbar{
+background:#000;
+color:#f3eded;
+padding:10px 7%;
+display:flex;
+justify-content:space-between;
+font-size:.9rem;
+}
+
+.topbar span{
+color:var(--gold);
+}
+
+/* HEADER */
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:#faf9f7;
+padding:18px 7%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:60px;
+height:60px;
+object-fit:cover;
+border-radius:50%;
+}
+
+.logo h2{
+font-family:'Cinzel',serif;
+font-size:1.7rem;
+color:var(--wine);
+}
+
+.logo h2 span{
+color:var(--gold);
+}
+
+nav a{
+text-decoration:none;
+margin:0 15px;
+color:#0c0c0c;
+font-weight:700;
+transition:.3s;
+ animation:fadeDown 1.5s ease;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+.header-icons{
+display:flex;
+gap:18px;
+font-size:1.2rem;
+}
+
+.header-icons i{
+cursor:pointer;
+transition:.3s;
+}
+
+.header-icons i:hover{
+color:var(--gold);
+transform:translateY(-3px);
+}
+
+/* HERO */
+
+.hero{
+min-height:90vh;
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+padding:90px 7%;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.6)),
+url('1778836979087.jpg');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:600px;
+color:white;
+animation:fadeUp 1s ease;
+}
+
+.hero-content span{
+letter-spacing:3px;
+color:var(--gold);
+font-size:.95rem;
+}
+
+.hero-content h1{
+font-family:'Cinzel',serif;
+font-size:5rem;
+line-height:1.1;
+margin:20px 0;
+}
+
+.hero-content p{
+line-height:1.9;
+margin-bottom:35px;
+color:#eee;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:35px;
+font-weight:600;
+text-decoration:none;
+transition:.4s;
+display:inline-block;
+}
+
+.gold-btn{
+background:var(--gold);
+color:black;
+}
+
+.gold-btn:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(212,175,109,.3);
+}
+
+.outline-btn{
+background:transparent;
+border:1px solid white;
+color:#FFECC0;
+}
+
+.outline-btn:hover{
+background:white;
+color:black;
+}
+
+/* CATEGORIES */
+
+.categories{
+padding:90px 7%;
+background:#fcedcc;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-family:'Cinzel',serif;
+font-size:3rem;
+color:var(--wine);
+}
+
+.section-title p{
+margin-top:12px;
+color:var(--gray);
+}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.category-card{
+position:relative;
+overflow:hidden;
+border-radius:25px;
+height:380px;
+cursor:pointer;
+}
+
+.category-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.7s;
+}
+
+.category-card:hover img{
+transform:scale(1.1);
+}
+
+.category-overlay{
+position:absolute;
+inset:0;
+background:linear-gradient(transparent,rgba(0,0,0,.8));
+display:flex;
+flex-direction:column;
+justify-content:flex-end;
+padding:30px;
+color:white;
+}
+
+.category-overlay h3{
+font-size:2rem;
+font-family:'Cinzel',serif;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:100px 7%;
+background:var(--light);
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);/*force 4 boxees per row*/
+gap: 20px;/*smaller gap=smaller boxes*/
+}
+
+.product-card{
+background:white;
+border-radius:25px;
+overflow:hidden;
+transition:.5s;
+position:relative;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+}
+
+.product-image{
+height: 200px;/*change this number to taste*/
+position:relative;
+overflow:hidden;
+}
+
+.product-image img{
+width:100%;
+height:100%;
+object-fit:cover;/*crops image nicely,no stretching*/
+transition:.6s;
+}
+
+.product-card:hover img{
+transform:scale(1.08);
+}
+.product-info {
+padding:15px;/*was 25px*/
+}
+.sale-tag{
+position:absolute;
+top:20px;
+left:20px;
+background:var(--wine);
+color:white;
+padding:8px 18px;
+border-radius:20px;
+font-size:.85rem;
+}
+
+.quick-actions{
+position:absolute;
+right:20px;
+top:20px;
+display:flex;
+flex-direction:column;
+gap:12px;
+opacity:0;
+transition:.4s;
+}
+
+.product-card:hover .quick-actions{
+opacity:1;
+}
+
+.quick-actions i{
+width:42px;
+height:42px;
+line-height:42px;
+text-align:center;
+background:#fcedcc;
+border-radius:50%;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.quick-actions i:hover{
+background:var(--gold);
+}
+
+.product-info{
+padding:25px;
+}
+
+.product-info h4{
+font-size:1.2rem;
+margin-bottom:10px;
+color:var(--wine);
+}
+
+.stars{
+color:gold;
+margin-bottom:10px;
+}
+
+.price{
+font-weight:700;
+color:var(--gold);
+font-size:1.1rem;
+}
+
+.old-price{
+text-decoration:line-through;
+color:#999;
+margin-left:10px;
+font-size:.95rem;
+}
+
+.add-cart{
+width:100%;
+margin-top:20px;
+padding:14px;
+border:none;
+border-radius:30px;
+background:var(--dark);
+color:white;
+font-weight:600;
+cursor:pointer;
+transition:.4s;
+}
+
+.add-cart:hover{
+background:var(--gold);
+color:black;
+}
+
+/* BANNER */
+
+.banner{
+margin:100px 7%;
+padding:80px;
+border-radius:35px;
+background:
+linear-gradient(rgba(75,16,32,.85),rgba(0,0,0,.85)),
+url('WhatsApp Image 2026-04-02 at 5.06.42 PM.jpeg');
+background-size:cover;
+background-position:center;
+text-align:center;
+color:white;
+}
+
+.banner h2{
+font-family:'Cinzel',serif;
+font-size:3.5rem;
+margin-bottom:20px;
+}
+
+.banner p{
+max-width:700px;
+margin:auto;
+line-height:1.9;
+margin-bottom:30px;
+}
+
+/* FEATURES */
+
+.features{
+padding:100px 7%;
+background:white;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:30px;
+}
+
+.feature-box{
+background:var(--light);
+padding:40px 30px;
+border-radius:25px;
+text-align:center;
+transition:.4s;
+}
+
+.feature-box:hover{
+transform:translateY(-8px);
+background:var(--wine);
+color:white;
+}
+
+.feature-box i{
+font-size:2.5rem;
+margin-bottom:20px;
+color:var(--gold);
+}
+
+/* INSTAGRAM */
+
+.instagram{
+padding:100px 7%;
+background:#fcedcc;
+}
+
+.insta-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.insta-grid img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+}
+
+.insta-grid img:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+background:#060606;
+color:white;
+padding:80px 7% 40px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+margin-bottom:50px;
+}
+
+.footer-column h3{
+margin-bottom:20px;
+font-family:'Cinzel',serif;
+color:var(--gold);
+}
+
+.footer-column p,
+.footer-column a{
+color:#ccc;
+line-height:2;
+text-decoration:none;
+display:block;
+}
+
+.footer-column a:hover{
+color:var(--gold);
+}
+
+.socials{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.socials i{
+width:45px;
+height:45px;
+line-height:45px;
+text-align:center;
+background:rgba(255,255,255,.08);
+border-radius:50%;
+transition:.4s;
+}
+
+.socials i:hover{
+background:var(--gold);
+color:black;
+transform:translateY(-5px);
+}
+
+.copyright{
+text-align:center;
+padding-top:30px;
+border-top:1px solid rgba(255,255,255,.08);
+color:#999;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:3rem;
+}
+
+nav{
+display:none;
+}
+
+.hero-buttons{
+justify-content:center;
+}
+
+.banner{
+padding:50px 30px;
+}
+
+.banner h2{
+font-size:2.5rem;
+}
+
+}
+.announcement-bar{
+background:linear-gradient(to right,#4b1020,#000);
+color:white;
+padding:12px;
+text-align:center;
+font-size:.95rem;
+letter-spacing:1px;
+animation:slide 8s linear infinite;
+}
+
+@keyframes slide{
+0%{opacity:.8;}
+50%{opacity:1;}
+100%{opacity:.8;}
+}
+
+.whatsapp-float{
+position:fixed;
+width:65px;
+height:65px;
+bottom:30px;
+right:25px;
+background:#25d366;
+color:white;
+border-radius:50%;
+text-align:center;
+line-height:65px;
+font-size:2rem;
+z-index:9999;
+box-shadow:0 10px 20px rgba(0,0,0,.25);
+transition:.4s;
+animation:pulse 2s infinite;
+}
+
+.whatsapp-float:hover{
+transform:scale(1.1);
+}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(37,211,102,.7);}
+70%{box-shadow:0 0 0 18px rgba(37,211,102,0);}
+100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+.testimonials{
+padding:100px 7%;
+background:#fff;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.testimonial-card{
+background:var(--light);
+padding:40px 30px;
+border-radius:25px;
+box-shadow:0 5px 20px rgba(0,0,0,.06);
+transition:.4s;
+}
+
+.testimonial-card:hover{
+transform:translateY(-8px);
+}
+
+.testimonial-card p{
+line-height:1.9;
+color:#030303;
+margin-bottom:20px;
+}
+
+.testimonial-card h4{
+color:var(--wine);
+}
+
+video-banner{
+height:70vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('WhatsApp Image 2026-04-02 at 5.06.42 PM.jpeg');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.video-overlay h2{
+font-size:4rem;
+font-family:'Cinzel',serif;
+margin-bottom:20px;
+}
+
+.cart-icon{
+position:relative;
+}
+
+.cart-icon span{
+position:absolute;
+top:-10px;
+right:-10px;
+background:var(--gold);
+color:black;
+width:22px;
+height:22px;
+line-height:22px;
+text-align:center;
+border-radius:50%;
+font-size:.8rem;
+font-weight:700;
+}
+
+product-card:hover{
+box-shadow:0 20px 40px rgba(212,175,109,.2);
+}
+/* SCROLL REVEAL */
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 0.8s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+.about-content.reveal{
+    transition-delay;
+}
+
+/*ABOUT/BRAND STORY SECTION*/
+.about-section{
+    padding: 80px 7%;
+    background: #fcedcc;
+}
+.about-container{
+    display:grid;
+    grid-template-columns: 1fr 1fr;/*2 equal columns*/
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin:0 auto;
+}
+.about-image img{
+    width:100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.about-content h2{
+    font-size:2.5rem;
+    color: var(--wine);/*Use my brand color*/
+    margin-bottom: 25px;
+    font-family: 'Cinzel',serif;;
+    line-height:1.2;
+    font-weight:600;
+    letter-spacing:1px;
+}
+.about-content p{
+    color: #0f0f0f;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+.btn-readmore{
+    display:inline-block;
+    background: #f5e6e8;
+    color: var(--wine);
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+margin-top:10px;
+transition: 0.3s;
+}
+.btn-readmore:hover{
+    background: var(--wine);
+    color:#fff;
+}
+/*Moblile-stacks verticalli*/
+@media(max-width:768px){
+    .about-container{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .about-content h2{
+        font-size:2rem;
+   
+    }
+    .about-imgage img{
+        height: 350px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+ 
+<div class="announcement-bar">
+<p>✨ New Luxury Collection Available Now — Free Kampala Delivery On Orders Above UGX 300,000</p>
+</div>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+<img src="logo.png">
+<h2>ARIVRA <span>LABEL</span></h2>
+ 
+</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="newarrivals.html">New Arrivals</a>
+<a href="about.html">About Us</a>
+<a href="customorders.html">Custom Orders</a>
+</nav>
+
+<div class="header-icons">
+<i class="fa-solid fa-magnifying-glass"></i>
+<i class="fa-regular fa-heart"></i>
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+
+<div class="cart-icon">
+<i class="fa-solid fa-bag-shopping"></i>
+<span>0</span>
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<span>ARIVRA LABEL!</span>
+
+<h1>Timeless Style.
+Made For You.</h1>
+
+<p>
+Discover elegant luxury fashion crafted for confident women.
+Explore exclusive collections, modern feminine designs and
+premium fashion made to make every queen feel iconic.
+</p>
+
+<div class="hero-buttons">
+<a href="customorders.html" class="btn gold-btn">Order Now</a>
+<a href="newarrivals.html" class="btn outline-btn">Explore Luxury</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories">
+
+<div class="section-title">
+<h2>Shop Categories</h2>
+<p>Luxury collections for every elegant moment</p>
+</div>
+
+<div class="category-grid">
+
+<div class="category-card">
+<img src="1000021954.jpg">
+<div class="category-overlay">
+<h3>Luxury Ankara</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="1000095327.jpg">
+<div class="category-overlay">
+<h3>Casual Chic</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="7be0cd2eab24276d96118a7a024e584a.jpg">
+<div class="category-overlay">
+<h3>Royal Collection</h3>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products">
+
+<div class="section-title">
+<h2>Best Sellers</h2>
+<p>Elegant pieces designed for queens</p>
+</div>
+
+<div class="product-grid">
+
+<div class="product-card">
+<div class="product-image">
+<img src="pink top.jpg">
+<span class="sale-tag">NEW</span>
+
+<div class="quick-actions">
+<i class="fa-regular fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+</div>
+
+<div class="product-info">
+<h4>Royal Tops</h4>
+<div class="stars">★★★★★</div>
+<p>Add a touch of elegance to your
+    wardrobe with our royal tops.
+    Designed in a soft lilac fabric.
+</p>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-image">
+<img src="1000112874.jpg">
+<span class="sale-tag">SALE</span>
+
+<div class="quick-actions">
+<i class="fa-regular fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+</div>
+
+<div class="product-info">
+<h4>Geometric Bell Sleeve</h4>
+<div class="stars">★★★★★</div>
+Featuring a striking geometric print in warm
+tones.It blends traditional Heritage with
+a mordern silhouette.
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-image">
+<img src="312303bcb98db4ae892318214ac7b09a (1).jpg">
+<span class="sale-tag">NEW</span>
+
+<div class="quick-actions">
+<i class="fa-regular fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+</div>
+
+<div class="product-info">
+<h4>Floral Wrap Dress</h4>
+<div class="stars">★★★★★</div>
+<p>Turn heads with this bold dress
+    designed for the modern women who loves
+    vibrant style with a touch of elegance.
+</p>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-image">
+<img src="b2fd300bf2955997f380393f8b53e451.jpg">
+<span class="sale-tag">SALE</span>
+
+<div class="quick-actions">
+<i class="fa-regular fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+</div>
+
+<div class="product-info">
+<h4>Satin Puffy Dress</h4>
+<div class="stars">★★★★★</div>
+<p>Make an unforgettable entrance in this
+    glamorous Evening Gown.
+    Designed for special occassions,it combines
+    a fitted,strapless beaded bodice with a 
+    satin skirk,red-carpet-ready look.
+</p>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!--Brand Story Section-->
+<section class="about-section">
+    <div class="about-container">
+        <!--left side-imgae-->
+        <div class="about-image">
+            <img src="1778837179591.jpg" alt="ArivraLabel Elegant Fashion">
+    </div>
+    <!--Right side-text-->
+    <div class="about-content">
+        <h2>MADE FOR ELEGANT<br>WOMEN</h2>
+        <p><strong>Arivra label</strong> is a luxury women fashion brand focused on creating timeless styles for modern women.
+            our collections combine femininity,confidenceand premium craftsmanship to deliver fashion that feels
+            royal.
+        </p>
+        <p>Every piece is designed with details,elegance and exclusivity to make every woman feel beautiful,powerful
+            and unforgettable </p>
+            <a href="about.html"class= "btn-readmore">Read More</a>
+    </div>
+    </div>
+</section>
+<!-- FEATURES -->
+
+<section class="features">
+
+<div class="section-title">
+<h2>Why Shop With Us</h2>
+<p>Premium luxury fashion experience</p>
+</div>
+
+<div class="feature-grid">
+
+<div class="feature-box">
+<i class="fa-solid fa-crown"></i>
+<h3>Luxury Quality</h3>
+<p>Premium craftsmanship and elegant finishing.</p>
+</div>
+
+<div class="feature-box">
+<i class="fa-solid fa-gem"></i>
+<h3>Exclusive Designs</h3>
+<p>Unique collections made for confident women.</p>
+</div>
+
+<div class="feature-box">
+<i class="fa-solid fa-truck-fast"></i>
+<h3>Fast Delivery</h3>
+<p>Reliable nationwide shipping and delivery.</p>
+</div>
+
+<div class="feature-box">
+<i class="fa-solid fa-heart"></i>
+<h3>Made With Passion</h3>
+<p>Elegant fashion crafted with creativity and love.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- INSTAGRAM -->
+
+<section class="instagram">
+
+<div class="section-title">
+<h2>Instagram Style</h2>
+<p>@arivralabel</p>
+</div>
+
+<div class="insta-grid">
+<img src="b060dd0267203b7c426885afea92d828.jpg">
+<img src="78dd6129376cc410cef3cc77573a4f80.jpg">
+<img src="1000111294.jpg">
+<img src="64d3a39e8d7754cd95cf74b5af464dc8.jpg">
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<div class="section-title">
+<h2>What Our Queens Say</h2>
+<p>Luxury loved by elegant women</p>
+</div>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+<p>
+“Arivra Label made me feel luxurious and confident. The finishing and elegance are unmatched.”
+</p>
+<h4>— Natasha M.</h4>
+</div>
+
+<div class="testimonial-card">
+<p>
+“The quality is premium and the designs are unique. Everyone kept asking where I bought my dress.”
+</p>
+<h4>— Anita K.</h4>
+</div>
+
+<div class="testimonial-card">
+<p>
+“Beautiful customer service and fast delivery. Definitely my favorite fashion brand.”
+</p>
+<h4>— Claire A.</h4>
+</div>
+
+</div>
+
+</section>
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div class="footer-column">
+<h3>Arivra Label</h3>
+<p>
+Luxury women fashion brand inspired by elegance,
+royalty and timeless feminine style.
+</p>
+
+<div class="socials">
+<i class="fab fa-instagram"></i>
+<i class="fab fa-facebook-f"></i>
+<i class="fab fa-tiktok"></i>
+<i class="fab fa-whatsapp"></i>
+</div>
+
+</div>
+
+<div class="footer-column">
+<h3>Shop</h3>
+<a href="#">Luxury Gowns</a>
+<a href="#">Casual Collection</a>
+<a href="#">Royal Collection</a>
+<a href="#">New Arrivals</a>
+</div>
+
+<div class="footer-column">
+<h3>Customer Care</h3>
+<a href="#">Track Order</a>
+<a href="#">Delivery</a>
+<a href="#">Returns</a>
+<a href="#">FAQs</a>
+</div>
+
+<div class="footer-column">
+<h3>Contact</h3>
+<p>+256 787 434 104</p>
+<p>arivralabel22@gmail.com</p>
+<p>Kampala, Uganda</p>
+</div>
+
+</div>
+<a href="https://wa.me/256787434104" class="whatsapp-float">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<div class="copyright">
+© 2026 Arivra Label. Timeless Style. Made For You.
+</div>
+
+</footer>
+<script>
+
+window.addEventListener('scroll',reveal);
+
+function reveal(){
+
+let reveals = document.querySelectorAll('.product-card,.feature-box,.testimonial-card,.category-card');
+
+for(let i = 0; i < reveals.length; i++){
+
+let windowHeight = window.innerHeight;
+let revealTop = reveals[i].getBoundingClientRect().top;
+let revealPoint = 100;
+
+if(revealTop < windowHeight - revealPoint){
+reveals[i].style.opacity = '1';
+reveals[i].style.transform = 'translateY(0)';
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
